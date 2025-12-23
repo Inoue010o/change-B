@@ -1,13 +1,18 @@
 // JavaScript
 console.log('Hello world!');
 
-const btn = document.querySelector('#btn');
-const text = document.querySelector('#text');
+const btnA = document.querySelector('#btn-a');
+const btnB = document.querySelector('#btn-b');
+const btnC = document.querySelector('#btn-c');
 
-// ボタンがクリックされたら、動作させる
-btn.addEventListener('click', () => {
-    // bodyにクラス名を付ける、または外す
-  document.body.classList.toggle('black');
-   // テキストを書き換える
-  text.textContent = 'Dark mode';
+btnA.addEventListener('click', () => {
+  document.documentElement.setAttribute('data-theme','color-a');
+});
+
+btnB.addEventListener('click', () => {
+  document.documentElement.setAttribute('data-theme','color-b');
+});
+
+btnC.addEventListener('click', () => {
+  document.documentElement.setAttribute('data-theme','color-c');
 });
